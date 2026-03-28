@@ -20,6 +20,7 @@ if (is_file(WRITEPATH . 'cache/routes.cache')) {
 // ========== AUTH ROUTES ==========
 $routes->GET('/', 'Home::index');
 $routes->GET('test-email', 'Home::send_test_email');
+$routes->GET('company-dashboard', 'Company::dashboard');
 // $routes->GET('/', 'Auth::index');
 $routes->GET('auth', 'Auth::index');
 $routes->POST('auth', 'Auth::login');
