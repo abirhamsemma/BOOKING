@@ -23,4 +23,25 @@ class Home extends BaseController
         
     }
 
+    public function send_test_email()
+    {
+        $email = \Config\Services::email();
+
+        $email->setTo('abelmulugeta2006@gmail.com');
+        $email->setSubject(subject: '🎉 Welcome to DallolTech!');
+        $email->setMessage('<h2 style="color:#2c3e50;">Hello 👋</h2><p>This is a test HTML email from Dallol Tech.</p>');
+
+
+        if ($email->send()) {
+
+            echo "Email sent";
+
+        } else {
+
+            echo "Email not sent";
+
+        }
+
+    }
+
 }
