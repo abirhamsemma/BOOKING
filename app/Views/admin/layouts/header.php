@@ -187,13 +187,13 @@
                 $session = session();
                 if($session->get('user_photo')) { 
                 ?>
-                <img alt="image" src="<?php echo base_url('') ?>assets/admin/bundles/admin/bundless/img/user.png" class="user-img-radious-style">
+                <img alt="image" src="<?= base_url('assets/admin/bundles/admin/bundless/img/user.png') ?>" class="user-img-radious-style">
                 <?php } else { ?>
                 <figure class="avatar mr-2 avatar-sm" data-initial="<?php echo ucwords($session->get('user_icon_name')) ?>"></figure>
                 <?php } ?>
-                <span class="d-sm-none d-lg-inline-block" style="color: black;">
+                <!-- <span class="d-sm-none d-lg-inline-block" style="color: black;">
                     <?php echo ucwords($session->get('user_full_name')) ?>
-                </span>
+                </span> -->
             </a>
             <div class="dropdown-menu dropdown-menu-right pullDown">
                 <div class="dropdown-title"> 

@@ -27,10 +27,8 @@
 	<!-- Plugins CSS -->
 	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/font-awesome/css/all.min.css') ?>">
 	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/bootstrap-icons/bootstrap-icons.css') ?>">
-	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/tiny-slider/tiny-slider.css') ?>">
-	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/glightbox/css/glightbox.css') ?>">
-	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/flatpickr/css/flatpickr.min.css') ?>">
-	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/choices/css/choices.min.css') ?>">
+	<link rel="stylesheet" type="text/css" href="<?= base_url('public/assets/website/vendor/overlay-scrollbar/css/overlayscrollbars.min.css') ?>">
+
 	
 
 	<!-- Theme CSS -->

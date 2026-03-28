@@ -19,11 +19,21 @@ if (is_file(WRITEPATH . 'cache/routes.cache')) {
 
 // ========== AUTH ROUTES ==========
 $routes->GET('/', 'Home::index');
+
+
+// Website route
 $routes->GET('test-email', 'Home::send_test_email');
+
+
+// Company Page
 $routes->GET('company-dashboard', 'Company::dashboard');
-// $routes->GET('/', 'Auth::index');
+
+
+//Admin Page
 $routes->GET('auth', 'Auth::index');
 $routes->POST('auth', 'Auth::login');
+
+
 $routes->GET('auth/sign_out', 'Auth::sign_out');
 
 // ========== DASHBOARD & FINANCE ==========
